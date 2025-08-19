@@ -1,0 +1,151 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f8f9fa;
+    color: #212529;
+    margin: 0;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+header h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+main {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    gap: 2rem;
+}
+
+.chant-list {
+    background: #fff;
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.chant-list h2 {
+    margin-top: 0;
+}
+
+.chant-list ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.chant-list li {
+    padding: 0.75rem 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out;
+}
+
+.chant-list li:hover {
+    background-color: #e9ecef;
+}
+
+.chant-list li.active {
+    background-color: #0d6efd;
+    color: #fff;
+}
+
+.chant-viewer {
+    background: #fff;
+    border-radius: 8px;
+    padding: 2rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.sheet-music {
+    min-height: 150px; /* Ensure container has a height before score is rendered */
+    background-color: #fff;
+    padding: 1rem;
+    border: 1px solid #dee2e6;
+    border-radius: 5px;
+}
+
+/* Exsurge renders SVG, so we can style it with CSS */
+.sheet-music svg {
+    width: 100%;
+    height: auto;
+}
+
+.sheet-music img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+    margin-top: 1rem;
+}
+
+.playback-controls, .pitch-controls {
+    margin-top: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.pitch-controls input[type="range"] {
+    flex-grow: 1;
+}
+
+.player {
+    margin-top: 2rem;
+}
+
+.player h4 {
+    margin-top: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.recording-controls button,
+.player > button {
+    background-color: #0d6efd;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 10px;
+    transition: background-color 0.2s;
+}
+
+.recording-controls button:disabled {
+    background-color: #6c757d;
+    cursor: not-allowed;
+}
+
+.recording-controls button:hover:not(:disabled),
+.player > button:hover:not(:disabled) {
+    background-color: #0b5ed7;
+}
+
+audio {
+    width: 100%;
+    margin-top: 0.5rem;
+}
+
+.placeholder {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    color: #6c757d;
+    height: 100%;
+}
